@@ -84,7 +84,7 @@ This repository includes a GitHub Actions pipeline that:
 
 ## ☁️ Infrastructure Setup (Terraform)
 
-Refer : https://github.com/Sakthiz/DevOps-Infra-Setup
+Refer : https://github.com/Sakthi-Manikandan/DevOps-Infra-Setup
 
 1. **Creates an EC2 instance**
 2. **Provisions security groups**
