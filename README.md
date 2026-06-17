@@ -189,7 +189,7 @@ This project demonstrates my ability to:
 
 📧 Email: [sakthimanikandan1718@gmail.com]
 🔗 LinkedIn: [[linkedin.com/in/sakthi-manikandan-a](https://www.linkedin.com/in/sakthi-manikandan-a-79101b23b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)]
-🔗 GitHub: [[github.com/Sakthiz](https://github.com/Sakthiz)]
+🔗 GitHub: [[github.com/Sakthi-Manikandan](https://github.com/Sakthi-Manikandan)]
 
 ---
 
